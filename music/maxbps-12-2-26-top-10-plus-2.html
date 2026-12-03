@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maxbps’ Top 10 + 5 — Max’s Picks</title>
-  <meta name="description" content="The ten songs I play most, plus five extras, with YouTube and Amazon links. Affiliate links disclosed.">
+  <meta name="description" content="Songs I actually play, plus five extras, with YouTube and Amazon links. Affiliate links disclosed.">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
@@ -36,8 +36,20 @@
 <p>I listen to a lot of music, and every so often I like to write down what is actually on repeat. This is the Dec. 2, 2026 edition: ten songs, plus a +1, +2, +3, +4, and +5. The play counts below come from my own YouTube and YouTube Music history. The Silence by Manchester Orchestra is my most-played song, with 54 plays. A few picks (Space and Time, I’m a Believer, Me Estás Tentando) are here because I love them, not because the play count says so. Click through, listen, and tell me what I missed.</p>
 <img src="../images/music/top10plus2-cover.jpg" alt="Maxbps’ Top 10 + 5 cover: the new Roadster flying on thrusters below Starship caught by the tower arms" style="width:100%;max-width:480px;display:block;margin:1em auto;border-radius:8px;">
 <div class="playlist-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5em 0;">
-  <iframe src="https://www.youtube.com/embed/videoseries?list=PLJCbSbiUnTmc" title="Maxbps’ Top 10 + 5 playlist" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  <iframe data-playlist-count="15" src="https://www.youtube.com/embed/videoseries?list=PLJCbSbiUnTmc" title="Maxbps’ Top 10 + 5 playlist" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
 </div>
+<script>
+(function () {
+  var frame = document.querySelector("iframe[data-playlist-count]");
+  if (!frame) return;
+  var count = parseInt(frame.getAttribute("data-playlist-count"), 10);
+  if (!count) return;
+  var n = Math.floor(Math.random() * count);
+  var src = frame.getAttribute("src") || "";
+  if (src.indexOf("index=") !== -1) return;
+  frame.src = src + (src.indexOf("?") >= 0 ? "&" : "?") + "index=" + n;
+})();
+</script>
 <p><a href="https://www.youtube.com/playlist?list=PLJCbSbiUnTmc">Open the playlist on YouTube</a></p>
 <h2>The Top 10</h2>
 <h3>1. The Killers — The Man</h3>
@@ -75,8 +87,9 @@
 <p>The +1: my second most-played song, at about 44 plays across the versions I have heard.</p>
 <p><a href="https://www.youtube.com/watch?v=2vxdzlkwv9o" rel="noopener">Watch or listen on YouTube</a> · <a class="product-link" href="https://www.amazon.com/s?k=The+Revivalists+Men+Amongst+Mountains&amp;tag=maxspicks04-20" rel="sponsored nofollow noopener">Men Amongst Mountains on Amazon</a> · <a class="product-link" href="https://www.amazon.com/s?k=The+Revivalists+Men+Amongst+Mountains+vinyl&amp;tag=maxspicks04-20" rel="sponsored nofollow noopener">Vinyl on Amazon</a></p>
 <h2>+2</h2>
-<h3>+2 “Outsourced Your Doubt” — coming soon</h3>
-<p>This one is stuck in my head and I am still tracking down the artist. When I find it, I will add it here.</p>
+<h3>+2 Alesia Dashko (feat. Claudia) — Outsourced the Doubt</h3>
+<p>I’ve had this one on repeat: about a hundred plays in the past two days. Alesia Dashko made it, with Claudia on vocals.</p>
+<p><a href="https://www.youtube.com/watch?v=MDZZG7ZuYAQ" rel="noopener">Watch or listen on YouTube</a></p>
 <h2>+3</h2>
 <h3>+3 Arctic Monkeys — Do I Wanna Know?</h3>
 <p>That heavy, slow riff hits and the whole room goes quiet. A late-night song I keep coming back to, about 15 plays in my history.</p>
